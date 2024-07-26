@@ -1,3 +1,10 @@
+# Table of Contents
+1. [Heading 1](#heading-1)
+2. [Heading 2](#heading-2)
+3. [Heading 3](#heading-3)
+4. etc.
+
+# Welcome
 Welcome to the Kellie-Watkins-Portfolio wiki!
 
 # Heading 1
