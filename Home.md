@@ -2,6 +2,9 @@ Welcome to the Kellie-Watkins-Portfolio wiki!
 
 # Heading 1
 All content under Heading 1 lives here.
+| col1 | col2 | col3 |
+--- | --- | --- |
+| col1 text | col2 text | col3 text |
 
 ## Heading 2
 All content under Heading 2 lives here.
