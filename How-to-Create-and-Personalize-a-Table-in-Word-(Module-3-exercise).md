@@ -1,8 +1,10 @@
-How to Create and Personalize a Table in Word
+This page includes two sets of instructions:
+1. How to Create a Table in Word 
+2. How to Personalize a Table in Word
+
 # Create a Table in Word
-The steps below will walk you through creating a new table in Word.
 ## Summary
-...
+[explain the use of using a Table into Word]
 ## Prerequisites
 * Microsoft Office / Word Subscription
 ## Steps
@@ -18,10 +20,8 @@ A table with the identified number of columns, rows, and AutoFit behavior will a
 ...
 
 # Personalize a Table in Word 
-...
-
 ## Summary
-...
+[explain the use of personalizing a Table into Word]
 
 ## Prerequisites
 ...
