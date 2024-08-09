@@ -1,6 +1,6 @@
 # Concept
 ## Summary
-here will write the features of product X
+Here I will walk through the main features of Microsoft Office 365's List application.
 
 ## Detailed Overview
 Product x provides
