@@ -1,6 +1,7 @@
-# Concept
+# Concept [List items in Microsoft Office 365 application's List application]
 ## Summary
 Here I will walk through the main features of Microsoft Office 365's List application.
+
 _In this section provide a brief summary of the conceptual information you plan to provide. This should allow the users to understand what they will find on this page._
 
 ## Detailed Overview
