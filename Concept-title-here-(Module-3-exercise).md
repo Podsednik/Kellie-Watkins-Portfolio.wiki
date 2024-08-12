@@ -1,4 +1,4 @@
-# Concept [List items in Microsoft Office 365 application's List application]
+# Features of Microsoft Office 365 List application
 ## Summary
 Here I will walk through the main features of Microsoft Office 365's List application.
 
