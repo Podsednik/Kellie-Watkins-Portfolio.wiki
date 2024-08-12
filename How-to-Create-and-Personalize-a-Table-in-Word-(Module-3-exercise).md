@@ -6,7 +6,7 @@ This page includes two sets of instructions:
 ## Summary
 [explain the use of using a Table into Word]
 ## Prerequisites
-* Microsoft Office / Word Subscription
+Before you can create a Table in word, you must have an active subscription to Microsoft Word of the full suite of Microsoft Office 365 applications.
 ## Steps
 1. Open Word on your Desktop.
 2. Select the **Insert** tab in the toolbar along the top left side of the window.
