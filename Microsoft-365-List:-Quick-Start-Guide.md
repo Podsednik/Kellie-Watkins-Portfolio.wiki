@@ -2,7 +2,7 @@
 Here you can find instructions and examples of how to setup your first list in the Microsoft 365 List application. 
 
 ## What is Microsoft 365 List?
-...
+... _In this section provide a brief summary of the conceptual information you plan to provide. A specific example often helps the users better understand a concept._
 
 ### Features of Microsoft 365 List application (Desktop)
 #### Summary
@@ -28,7 +28,6 @@ Features included are:
 ## Microscoft 365 List Example: Standard Setup 
 You can use it to... [STANDARD SETUP explanation with images]
 
-_In this section provide a brief summary of the conceptual information you plan to provide. A specific example often helps the users better understand a concept._
 
 # How to Setup Microsoft 365 List application (Desktop)
 ... 
