@@ -1,14 +1,17 @@
 # Microsoft 365 List: What is List and how does it work?
 Here you can find instructions and examples of how to setup your first list in the Microsoft 365 List application. 
 
-## Features of Microsoft 365 List application (Desktop)
-### Summary
+## What is Microsoft 365 List?
+...
+
+### Features of Microsoft 365 List application (Desktop)
+#### Summary
 Here I will walk through the main features of the Microsoft 365 Lists application.
 WHAT IS LIST USED FOR?
 
 _In this section provide a brief summary of the conceptual information you plan to provide. This should allow the users to understand what they will find on this page._
 
-### Detailed Overview
+#### Detailed Overview
 _In this section provide the details related to your conceptual information. This should allow the users to deep dive into understand the concept. Use appropriate graphics or video files to explain the details._
 
 _Product x provides
@@ -22,8 +25,8 @@ Features included are:
 * etc. 
 * etc.
 
-### Example: Standard Setup Task
-You can use it to... [STANDARD SETUP]
+## Microscoft 365 List Example: Standard Setup 
+You can use it to... [STANDARD SETUP explanation with images]
 
 _In this section provide a brief summary of the conceptual information you plan to provide. A specific example often helps the users better understand a concept._
 
