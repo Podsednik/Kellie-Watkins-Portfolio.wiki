@@ -1,4 +1,4 @@
-# Microsoft 365 List: Quick Start Guide
+# Microsoft 365 List: Use Case Example and Setup
 Here you can find instructions and examples of how to setup your first list in the Microsoft 365 List application. 
 
 ## Features of Microsoft 365 List application (Desktop)
@@ -26,4 +26,17 @@ Features included are:
 You can use it to... [STANDARD SETUP]
 
 _In this section provide a brief summary of the conceptual information you plan to provide. A specific example often helps the users better understand a concept._
+
+# How to Setup Microsoft 365 List application (Desktop)
+... 
+
+## Task 1: Choosing a List template
+...
+
+## Task 2: Editing List fields
+...
+
+## Task 3: Adding items to List
+... 
+
 
