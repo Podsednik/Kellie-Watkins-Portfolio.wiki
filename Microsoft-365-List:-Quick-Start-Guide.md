@@ -1,4 +1,4 @@
-# Microsoft 365 List: Use Case Example and Setup
+# Microsoft 365 List: What is List and how does it work?
 Here you can find instructions and examples of how to setup your first list in the Microsoft 365 List application. 
 
 ## Features of Microsoft 365 List application (Desktop)
