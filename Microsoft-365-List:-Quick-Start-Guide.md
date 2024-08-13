@@ -1,7 +1,7 @@
 # Microsoft 365 List: Quick Start Guide
 Here you can find instructions and examples of how to setup your first list in the Microsoft 365 List application. 
 
-## Features of Microsoft 365 List application
+## Features of Microsoft 365 List application (Desktop)
 ### Summary
 Here I will walk through the main features of the Microsoft 365 Lists application.
 WHAT IS LIST USED FOR?
