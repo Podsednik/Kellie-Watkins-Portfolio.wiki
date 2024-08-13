@@ -22,7 +22,7 @@ Features included are:
 * etc. 
 * etc.
 
-### Example
+### Example: Standard Setup Task
 You can use it to... [STANDARD SETUP]
 
 _In this section provide a brief summary of the conceptual information you plan to provide. A specific example often helps the users better understand a concept._
