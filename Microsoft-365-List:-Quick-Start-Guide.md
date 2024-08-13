@@ -25,8 +25,9 @@ Features included are:
 * etc. 
 * etc.
 
-## Microscoft 365 List Example: Standard Setup 
-You can use it to... [STANDARD SETUP explanation with images]
+## Microscoft 365 List Example: Standard Setup (Desktop)
+You can use it to... 
+[STANDARD SETUP explanation with images]
 
 
 # How to Setup Microsoft 365 List application (Desktop)
