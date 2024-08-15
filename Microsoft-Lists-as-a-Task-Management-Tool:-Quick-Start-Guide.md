@@ -21,7 +21,7 @@ When you first open up List and create a new list, you are given several options
 | From existing list | From CSV |
 --- | --- |
 This option allows a user to create a new list based on an existing list they already have access to, usually a list they need to duplicate for a similar project with different data. | This option allows a user to upload existing data from a CSV file to create a list from an existing set of data (e.g. Excel). |
-| <img src="https://github.com/Podsednik/Kellie-Watkins-Portfolio/blob/main/Microsoft%20Lists%20new%20list%20menu%20-%20from%20existing%20list%20call%20out.png?raw=true" width="450"> | <img src="https://github.com/Podsednik/Kellie-Watkins-Portfolio/blob/main/Microsoft%20Lists%20new%20list%20menu%20-%20from%20CSV%20call%20out.png?raw=true" width="450"> |
+| <img src="https://github.com/Podsednik/Kellie-Watkins-Portfolio/blob/main/Microsoft%20Lists%20new%20list%20menu%20-%20from%20existing%20list%20call%20out.png?raw=true"> | <img src="https://github.com/Podsednik/Kellie-Watkins-Portfolio/blob/main/Microsoft%20Lists%20new%20list%20menu%20-%20from%20CSV%20call%20out.png?raw=true"> |
 
 
 ## Example: Standard Setup using Issue Tracker Template (Desktop)
@@ -32,7 +32,6 @@ Below is an example of the Microsoft Issue Tracker template.
 When selecting the Issue Tracker template, you will be shown the template example to review  before choosing to use the template.
 
 <img src="https://github.com/Podsednik/Kellie-Watkins-Portfolio/blob/main/Microsoft%20Lists%20new%20list%20menu%20-%20issue%20tracker%20example%20window.png?raw=true" width="500">
-
 
 ***
 
