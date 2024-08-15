@@ -16,7 +16,7 @@ When you first open up List and create a new list, you are given several options
 | Templates | Blank list | From existing list | From CSV |
 --- | --- | --- | ---| 
 | This option includes a collection of templates to choose from provided by Microsoft. This is the easiest way to get started using Lists as a tool. | This option allows a user to start a list from scratch with no preset columns or rules. | This option allows a user to create a new list based on an existing list they already have access to, whether it is their own personal list or a corporate list they need to duplicate for a similar project with different data. | This option allows a user to upload existing data from a CSV file to create a list from an existing set of data (e.g. Excel). |
-<img src = "https://github.com/Podsednik/Kellie-Watkins-Portfolio/blob/main/Microsoft%20Lists%20new%20list%20menu%20-%20templates%20call%20out.png" width="500"> | <img src = "https://github.com/Podsednik/Kellie-Watkins-Portfolio/blob/main/Microsoft%20Lists%20new%20list%20menu%20-%20blank%20list%20call%20out.png?raw=true" width="500"> | <img src = "" width="500"> |
+<img src = "https://github.com/Podsednik/Kellie-Watkins-Portfolio/blob/main/Microsoft%20Lists%20new%20list%20menu%20-%20templates%20call%20out.png"> | <img src = "https://github.com/Podsednik/Kellie-Watkins-Portfolio/blob/main/Microsoft%20Lists%20new%20list%20menu%20-%20blank%20list%20call%20out.png?raw=true"> | <img src = "https://github.com/Podsednik/Kellie-Watkins-Portfolio/blob/main/Microsoft%20Lists%20new%20list%20menu%20-%20from%20existing%20list%20call%20out.png?raw=true"> | <img src = ""> |
 
 
 ## Microscoft 365 List Example: Standard Setup (Desktop)
