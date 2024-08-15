@@ -31,7 +31,10 @@ Below is an example of the Microsoft Issue Tracker template.
 
 When selecting the Issue Tracker template, you will be shown the template example to review  before choosing to use the template.
 
-<img src="..." width="500">
+<img src="https://github.com/Podsednik/Kellie-Watkins-Portfolio/blob/main/Microsoft%20Lists%20new%20list%20menu%20-%20issue%20tracker%20example%20window.png?raw=true" width="500">
+
+
+***
 
 # How to Setup Microsoft 365 List application (Desktop)
 ... 
