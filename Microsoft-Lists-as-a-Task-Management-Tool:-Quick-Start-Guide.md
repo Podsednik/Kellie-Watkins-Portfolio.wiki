@@ -7,22 +7,14 @@ In the sections below, you will find instructions and examples of how to setup y
 ## Features of Microsoft 365 List application (Desktop)
 Here I will walk through the main features of the Microsoft 365 Lists application. This includes:
 * Templates 
-* Blank List 
+* Blank list 
 * From existing list
 * From CSV
 
 ### Detailed Overview
-#### Templates
-When you first open up List and create a new list, you are given several options, including a collection of templates to choose from provided by Microsoft. This is the easiest way to get started using Lists as a tool. 
-
-<img src = "https://github.com/Podsednik/Kellie-Watkins-Portfolio/blob/main/Microsoft%20Lists%20new%20list%20menu%20-%20templates%20call%20out.png" width="500">
-
-#### Blank List 
-...
-#### From existing list
-...
-#### From CSV
-... Importing Content via CSV/Excel
+| Templates | Blank list | From existing list | From CSV |
+--- | --- | --- | ---| 
+| Templates - When you first open up List and create a new list, you are given several options, including a collection of templates to choose from provided by Microsoft. This is the easiest way to get started using Lists as a tool. <img src = "https://github.com/Podsednik/Kellie-Watkins-Portfolio/blob/main/Microsoft%20Lists%20new%20list%20menu%20-%20templates%20call%20out.png" width="300"> | Blank list -  | From existing list - | From CSV - _... Importing Content via CSV/Excel_ |
 
 ## Microscoft 365 List Example: Standard Setup (Desktop)
 You can use it to... 
