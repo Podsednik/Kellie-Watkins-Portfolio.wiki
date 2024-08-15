@@ -1,0 +1,40 @@
+# Microsoft Lists
+The Microsoft Lists (Lists) application is a tool designed for task, asset, or time management, along with a wide variety of other functions, allowing users to track specific project information in a variety of ways. Users can share the status of the items in their list with a team of collaborators, and collectively update and mark tasks as complete in a cloud based environment. Lists allows users to personalize any of their lists to track individual tasks, solidify an itinerary or schedule, keep an organized list of items (e.g. recipes, playlists, gift ideas, etc.), and/or manage a defined collection of assets.
+
+In this Quick Start Guide, we will be using Lists as a Task Management Tool and identifying items in our list as Task Items.
+In the sections below, you will find instructions and examples of how to setup your first list in the Microsoft Lists application. 
+
+## Features of Microsoft 365 List application (Desktop)
+Here I will walk through the main features of the Microsoft 365 Lists application. This includes:
+* Templates 
+* Blank List 
+* From existing list
+* From CSV
+
+### Detailed Overview
+#### Templates
+When you first open up List and create a new list, you are given several options, including a collection of templates to choose from provided by Microsoft. This is the easiest way to get started using Lists as a tool. 
+#### Blank List 
+...
+#### From existing list
+...
+#### From CSV
+... Importing Content via CSV/Excel
+
+## Microscoft 365 List Example: Standard Setup (Desktop)
+You can use it to... 
+[STANDARD SETUP explanation with images]
+
+# How to Setup Microsoft 365 List application (Desktop)
+... 
+
+## Task 1: Choosing a List template
+...
+
+## Task 2: Editing List fields
+...
+
+## Task 3: Adding items to List
+... 
+
+
