@@ -14,6 +14,7 @@ Here I will walk through the main features of the Microsoft 365 Lists applicatio
 ### Detailed Overview
 #### Templates
 When you first open up List and create a new list, you are given several options, including a collection of templates to choose from provided by Microsoft. This is the easiest way to get started using Lists as a tool. 
+![template options](Microsoft Lists new list menu - templates call out.png)
 
 #### Blank List 
 ...
